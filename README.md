@@ -390,6 +390,7 @@ Part - B Patterns <br>
 | [0184-department-highest-salary](https://github.com/Manthan894/LeetCode-Question/tree/main/0184-department-highest-salary/) | Medium |
 | [0185-department-top-three-salaries](https://github.com/Manthan894/LeetCode-Question/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0511-game-play-analysis-i](https://github.com/Manthan894/LeetCode-Question/tree/main/0511-game-play-analysis-i/) | Easy |
+| [0550-game-play-analysis-iv](https://github.com/Manthan894/LeetCode-Question/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Manthan894/LeetCode-Question/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0585-investments-in-2016](https://github.com/Manthan894/LeetCode-Question/tree/main/0585-investments-in-2016/) | Medium |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Manthan894/LeetCode-Question/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
