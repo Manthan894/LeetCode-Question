@@ -398,6 +398,7 @@ Part - B Patterns <br>
 | [0596-classes-with-at-least-5-students](https://github.com/Manthan894/LeetCode-Question/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0601-human-traffic-of-stadium](https://github.com/Manthan894/LeetCode-Question/tree/main/0601-human-traffic-of-stadium/) | Hard |
 | [0607-sales-person](https://github.com/Manthan894/LeetCode-Question/tree/main/0607-sales-person/) | Easy |
+| [0608-tree-node](https://github.com/Manthan894/LeetCode-Question/tree/main/0608-tree-node/) | Medium |
 | [0610-triangle-judgement](https://github.com/Manthan894/LeetCode-Question/tree/main/0610-triangle-judgement/) | Easy |
 | [0619-biggest-single-number](https://github.com/Manthan894/LeetCode-Question/tree/main/0619-biggest-single-number/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/Manthan894/LeetCode-Question/tree/main/0627-swap-sex-of-employees/) | Easy |
