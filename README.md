@@ -122,6 +122,7 @@ Part - B Patterns <br>
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Manthan894/LeetCode-Question/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/Manthan894/LeetCode-Question/tree/main/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/Manthan894/LeetCode-Question/tree/main/0036-valid-sudoku/) | Medium |
+| [0039-combination-sum](https://github.com/Manthan894/LeetCode-Question/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Manthan894/LeetCode-Question/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Manthan894/LeetCode-Question/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/Manthan894/LeetCode-Question/tree/main/0056-merge-intervals/) | Medium |
@@ -514,6 +515,7 @@ Part - B Patterns <br>
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Manthan894/LeetCode-Question/tree/main/0022-generate-parentheses/) | Medium |
+| [0039-combination-sum](https://github.com/Manthan894/LeetCode-Question/tree/main/0039-combination-sum/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
