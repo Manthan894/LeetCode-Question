@@ -187,6 +187,7 @@ Part - B Patterns <br>
 | [0033-search-in-rotated-sorted-array](https://github.com/Manthan894/LeetCode-Question/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Manthan894/LeetCode-Question/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/Manthan894/LeetCode-Question/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/Manthan894/LeetCode-Question/tree/main/0069-sqrtx/) | Easy |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Manthan894/LeetCode-Question/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Manthan894/LeetCode-Question/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0275-h-index-ii](https://github.com/Manthan894/LeetCode-Question/tree/main/0275-h-index-ii/) | Medium |
@@ -216,6 +217,7 @@ Part - B Patterns <br>
 | [0029-divide-two-integers](https://github.com/Manthan894/LeetCode-Question/tree/main/0029-divide-two-integers/) | Medium |
 | [0043-multiply-strings](https://github.com/Manthan894/LeetCode-Question/tree/main/0043-multiply-strings/) | Medium |
 | [0066-plus-one](https://github.com/Manthan894/LeetCode-Question/tree/main/0066-plus-one/) | Easy |
+| [0069-sqrtx](https://github.com/Manthan894/LeetCode-Question/tree/main/0069-sqrtx/) | Easy |
 | [0202-happy-number](https://github.com/Manthan894/LeetCode-Question/tree/main/0202-happy-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/Manthan894/LeetCode-Question/tree/main/0509-fibonacci-number/) | Easy |
 | [0877-stone-game](https://github.com/Manthan894/LeetCode-Question/tree/main/0877-stone-game/) | Medium |
@@ -590,4 +592,8 @@ Part - B Patterns <br>
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/Manthan894/LeetCode-Question/tree/main/0043-multiply-strings/) | Medium |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/Manthan894/LeetCode-Question/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
