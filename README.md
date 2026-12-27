@@ -218,6 +218,7 @@ Part - B Patterns <br>
 | [0043-multiply-strings](https://github.com/Manthan894/LeetCode-Question/tree/main/0043-multiply-strings/) | Medium |
 | [0066-plus-one](https://github.com/Manthan894/LeetCode-Question/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/Manthan894/LeetCode-Question/tree/main/0069-sqrtx/) | Easy |
+| [0070-climbing-stairs](https://github.com/Manthan894/LeetCode-Question/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/Manthan894/LeetCode-Question/tree/main/0202-happy-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/Manthan894/LeetCode-Question/tree/main/0509-fibonacci-number/) | Easy |
 | [0877-stone-game](https://github.com/Manthan894/LeetCode-Question/tree/main/0877-stone-game/) | Medium |
@@ -246,6 +247,7 @@ Part - B Patterns <br>
 | [0032-longest-valid-parentheses](https://github.com/Manthan894/LeetCode-Question/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/Manthan894/LeetCode-Question/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Manthan894/LeetCode-Question/tree/main/0053-maximum-subarray/) | Medium |
+| [0070-climbing-stairs](https://github.com/Manthan894/LeetCode-Question/tree/main/0070-climbing-stairs/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Manthan894/LeetCode-Question/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0509-fibonacci-number](https://github.com/Manthan894/LeetCode-Question/tree/main/0509-fibonacci-number/) | Easy |
 | [0871-minimum-number-of-refueling-stops](https://github.com/Manthan894/LeetCode-Question/tree/main/0871-minimum-number-of-refueling-stops/) | Hard |
@@ -444,6 +446,7 @@ Part - B Patterns <br>
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Manthan894/LeetCode-Question/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/Manthan894/LeetCode-Question/tree/main/0509-fibonacci-number/) | Easy |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Manthan894/LeetCode-Question/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 ## Tree
