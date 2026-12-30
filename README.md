@@ -135,6 +135,7 @@ Part - B Patterns <br>
 | [0066-plus-one](https://github.com/Manthan894/LeetCode-Question/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Manthan894/LeetCode-Question/tree/main/0088-merge-sorted-array/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/Manthan894/LeetCode-Question/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0136-single-number](https://github.com/Manthan894/LeetCode-Question/tree/main/0136-single-number/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Manthan894/LeetCode-Question/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Manthan894/LeetCode-Question/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0169-majority-element](https://github.com/Manthan894/LeetCode-Question/tree/main/0169-majority-element/) | Easy |
@@ -202,6 +203,7 @@ Part - B Patterns <br>
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/Manthan894/LeetCode-Question/tree/main/0029-divide-two-integers/) | Medium |
+| [0136-single-number](https://github.com/Manthan894/LeetCode-Question/tree/main/0136-single-number/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/Manthan894/LeetCode-Question/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Manthan894/LeetCode-Question/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Manthan894/LeetCode-Question/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
